@@ -1,0 +1,18 @@
+#include<stdio.h>
+int main(void)
+{
+    int a[100],i,limit,sum=0;
+    printf("enter the limit:");
+    scanf("%d",&limit);
+    printf("enter values:");
+    for(i=0;i<limit;i++){
+    scanf("%d",&a[i]);
+    }
+    printf("result:");
+    for(i=0;i<limit;i++)
+    {
+        sum=sum+a[i];
+    
+    }
+    printf("REsult%d",sum);
+}

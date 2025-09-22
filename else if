@@ -1,0 +1,30 @@
+#include<stdio.h>
+int main()
+{
+    int a,b,c,m;
+    printf("enter a number:");
+    scanf("%d",&a);
+    printf("enter a number:");
+    scanf("%d",&b);
+    printf("1 for addition \n2 for substraction \n3 for multiplication \n4 for division");
+    printf("\nenter your choice:");
+    scanf("%d",&c);
+    if(c==1){
+        m=a+b;
+    }
+    else if(c==2){
+        m=a-b;
+    }
+    else if(c==3){
+        
+        m=a*b;
+    }
+    else if(c==4){
+        m=a/b;
+    }
+    else
+    {
+        printf("fool");
+    }
+    printf("result is%d",m);
+}
